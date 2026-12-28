@@ -1,0 +1,29 @@
+{
+ "name": "Q400 Brief",
+ "short_name": "Q400 Brief",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#081627",
+ "theme_color": "#081627",
+ "description": "Briefings, airports, live weather, logbook and flight timers for Dash 8 Q400 pilots.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

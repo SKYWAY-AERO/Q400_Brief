@@ -5,8 +5,8 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#081627",
- "theme_color": "#081627",
+ "background_color": "#010716",
+ "theme_color": "#010716",
  "description": "Briefings, airports, live weather, logbook and flight timers for Dash 8 Q400 pilots.",
  "icons": [
   {
